@@ -1,10 +1,20 @@
 {
+  "dependencies": {
+    "dot": "^1.1.3",
+    "dotenv": "^17.2.3",
+    "env": "^0.0.2",
+    "express": "^5.2.1",
+    "mongoose": "^9.0.2",
+    "nodemon": "^3.1.11"
+  },
   "name": "entri_elevate_fsd_backendassignment_02",
   "version": "1.0.0",
   "description": "",
+  "main": "server.js",
+  "devDependencies": {},
   "scripts": {
-    "start": "node src/server.js",
-    "dev": "nodemon src/server.js"
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "nodemon server.js"
   },
   "repository": {
     "type": "git",
@@ -16,14 +26,5 @@
   "bugs": {
     "url": "https://github.com/rovxn/Entri_Elevate_FSD_BackendAssignment_02/issues"
   },
-  "homepage": "https://github.com/rovxn/Entri_Elevate_FSD_BackendAssignment_02#readme",
-  "devDependencies": {
-    "nodemon": "^3.1.11"
-  },
-  "dependencies": {
-    "cors": "^2.8.5",
-    "dotenv": "^17.2.3",
-    "express": "^5.2.1",
-    "mongoose": "^9.0.0"
-  }
+  "homepage": "https://github.com/rovxn/Entri_Elevate_FSD_BackendAssignment_02#readme"
 }
