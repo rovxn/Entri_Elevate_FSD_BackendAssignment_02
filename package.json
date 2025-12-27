@@ -1,0 +1,29 @@
+{
+  "name": "entri_elevate_fsd_backendassignment_02",
+  "version": "1.0.0",
+  "description": "",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "nodemon src/server.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/rovxn/Entri_Elevate_FSD_BackendAssignment_02.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/rovxn/Entri_Elevate_FSD_BackendAssignment_02/issues"
+  },
+  "homepage": "https://github.com/rovxn/Entri_Elevate_FSD_BackendAssignment_02#readme",
+  "devDependencies": {
+    "nodemon": "^3.1.11"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.3",
+    "express": "^5.2.1",
+    "mongoose": "^9.0.0"
+  }
+}
